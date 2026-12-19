@@ -1,0 +1,8 @@
+/* Glavni CSS datotek teme.
+ *
+ * Ovo je glavni ulazni datoteka teme. Varijante teme (flavors) se
+ * nalaze u folderu themes/ i mogu se uključiti kao zasebne teme.
+ *
+ * Primjer u Custom CSS code:
+ * @import url('https://cdn.jsdelivr.net/gh/<user>/<repo>@latest/theme.css')
+ */
