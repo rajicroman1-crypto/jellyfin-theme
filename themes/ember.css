@@ -4,33 +4,33 @@
  * Custom CSS code u Jellyfinu, npr.:
  * @import url('https://cdn.jsdelivr.net/gh/<user>/<repo>@latest/themes/ember.css')
  *
- * "Ember" je tema sa topljom, dubkom crveno-oranžnom pozadinom
- * i ognjenim akcentima, opće različita od drugih tema (npr. teme
- * "Aurora" i "Ocean").
+ * "Ember" je tema inspiriran HBO Max, sa dubkom crnom pozadinom,
+ * topljom dark pozadinom i ljubičastim (purple) akcentima, opće
+ * različita od drugih tema (npr. teme "Aurora" i "Ocean").
  */
 :root {
     /* Legacy (10.x) CSS varijable */
-    --main-color: #ff7a3c;
-    --main-background: #1a0f0a;
-    --main-background-transparent: rgba(26, 15, 10, 0.85);
-    --hover-background: rgba(255, 122, 60, 0.14);
-    --hover-background-transparent: rgba(255, 122, 60, 0.08);
-    --second-background: #2a1611;
-    --main-text: #f5e9e2;
+    --main-color: #7c3aed;
+    --main-background: #0a0a0a;
+    --main-background-transparent: rgba(10, 10, 10, 0.85);
+    --hover-background: rgba(124, 58, 237, 0.18);
+    --hover-background-transparent: rgba(124, 58, 237, 0.12);
+    --second-background: #1a1a1a;
+    --main-text: #ffffff;
     --white-text: #ffffff;
-    --dimmer-text: #c8a898;
-    --red-color: #ff5252;
-    --green-color: #66bb6a;
-    --blue-color: #64b5f6;
-    --cyan-color: #4dd0e1;
-    --yellow-color: #ffb74d;
+    --dimmer-text: #b3b3b3;
+    --red-color: #ff6b6b;
+    --green-color: #4ade80;
+    --blue-color: #4dabf7;
+    --cyan-color: #22d3ee;
+    --yellow-color: #ffd166;
 
     /* Nova web (Jellyfin 12+) */
-    --jf-palette-background-default: #1a0f0a;
-    --jf-palette-background-secondary: #2a1611;
-    --jf-palette-primary-main: #ff7a3c;
-    --jf-palette-primary-focus: #ffab91;
-    --jf-palette-text-primary: #f5e9e2;
-    --jf-palette-text-secondary: #c8a898;
-    --jf-palette-surface-primary: #2a1611;
+    --jf-palette-background-default: #0a0a0a;
+    --jf-palette-background-secondary: #1a1a1a;
+    --jf-palette-primary-main: #7c3aed;
+    --jf-palette-primary-focus: #a78bfa;
+    --jf-palette-text-primary: #ffffff;
+    --jf-palette-text-secondary: #b3b3b3;
+    --jf-palette-surface-primary: #1a1a1a;
 }
