@@ -27,12 +27,11 @@ Varijante teme (flavors) treba definirati u koraku `themes/` (npr. `themes/my-va
 ├── LICENSE
 ├── .gitignore
 ├── theme.css          # glavni CSS datotek teme
-├── themes/            # varijante teme (flavors)
-│   ├── .gitkeep
-└── .github/           # (opcija) CI workflow
+└── themes/            # varijante teme (flavors)
+    └── .gitkeep
 ```
 
-- `theme.css` — glavni CSS datotek teme (polja prilikom initijacije tema).
+- `theme.css` — glavni CSS datotek teme (početna datoteka teme).
 - `themes/` — folder za varijante/flavors teme (svaki datotek u ovom folderu može biti uključen kao zasebna tema).
 
 ## Ključni CSS varijable koje tema override-uje
