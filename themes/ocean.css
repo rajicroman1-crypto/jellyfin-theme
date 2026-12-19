@@ -1,0 +1,35 @@
+/* Temu "Ocean".
+ *
+ * Ovo je datoteka teme (flavor) u koraku themes/. Aktivira se kroz
+ * Custom CSS code u Jellyfinu, npr.:
+ * @import url('https://cdn.jsdelivr.net/gh/<user>/<repo>@latest/themes/ocean.css')
+ *
+ * "Ocean" je tema sa dubokom plavnom pozadinom i cyan/akcentnim
+ * bojama, opće različita od drugih tema (npr. light temu ili dark temu).
+ */
+:root {
+    /* Legacy (10.x) CSS varijable */
+    --main-color: #00b4d8;
+    --main-background: #0a1a2f;
+    --main-background-transparent: rgba(10, 26, 47, 0.85);
+    --hover-background: rgba(0, 180, 216, 0.18);
+    --hover-background-transparent: rgba(0, 180, 216, 0.12);
+    --second-background: #10264a;
+    --main-text: #eaf6ff;
+    --white-text: #ffffff;
+    --dimmer-text: #9fb3c8;
+    --red-color: #ff6b6b;
+    --green-color: #4ade80;
+    --blue-color: #4dabf7;
+    --cyan-color: #22d3ee;
+    --yellow-color: #ffd166;
+
+    /* Nova web (Jellyfin 12+) */
+    --jf-palette-background-default: #0a1a2f;
+    --jf-palette-background-secondary: #10264a;
+    --jf-palette-primary-main: #00b4d8;
+    --jf-palette-primary-focus: #22d3ee;
+    --jf-palette-text-primary: #eaf6ff;
+    --jf-palette-text-secondary: #9fb3c8;
+    --jf-palette-surface-primary: #10264a;
+}

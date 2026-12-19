@@ -1,0 +1,36 @@
+/* Temu "Aurora".
+ *
+ * Ovo je datoteka teme (flavor) u koraku themes/. Aktivira se kroz
+ * Custom CSS code u Jellyfinu, npr.:
+ * @import url('https://cdn.jsdelivr.net/gh/<user>/<repo>@latest/themes/aurora.css')
+ *
+ * "Aurora" je tema sa svjetlosnom pozadinom, zelene i ljubičaste
+ * akcentima, opće različita od drugih tema (npr. tema "Ocean").
+ */
+:root {
+    /* Legacy (10.x) CSS varijable */
+    --main-color: #6d5df6;
+    --main-background: #f6f7fb;
+    --main-background-transparent: rgba(246, 247, 251, 0.85);
+    --hover-background: rgba(109, 93, 246, 0.14);
+    --hover-background-transparent: rgba(109, 93, 246, 0.08);
+    --second-background: #e7ebf5;
+    --main-text: #1f2430;
+    --white-text: #ffffff;
+    --dimmer-text: #5a6072;
+    --red-color: #e5484d;
+    --green-color: #1f9d55;
+    --blue-color: #3b82f6;
+    --cyan-color: #0ea5b7;
+    --yellow-color: #d9a021;
+
+    /* Nova web (Jellyfin 12+) */
+    --jf-palette-background-default: #f6f7fb;
+    --jf-palette-background-secondary: #e7ebf5;
+    --jf-palette-primary-main: #6d5df6;
+    --jf-palette-primary-focus: #8b5cf6;
+    --jf-palette-text-primary: #1f2430;
+    --jf-palette-text-secondary: #5a6072;
+    --jf-palette-surface-primary: #ffffff;
+    --jf-palette-card-borderRadius: 10px;
+}

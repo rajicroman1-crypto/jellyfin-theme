@@ -28,11 +28,22 @@ Varijante teme (flavors) treba definirati u koraku `themes/` (npr. `themes/my-va
 ├── .gitignore
 ├── theme.css          # glavni CSS datotek teme
 └── themes/            # varijante teme (flavors)
-    └── .gitkeep
+    ├── .gitkeep
+    ├── ocean.css
+    ├── aurora.css
+    └── ember.css
 ```
 
 - `theme.css` — glavni CSS datotek teme (početna datoteka teme).
 - `themes/` — folder za varijante/flavors teme (svaki datotek u ovom folderu može biti uključen kao zasebna tema).
+
+## Dostupne teme
+
+- `themes/ocean.css` — tema sa dubkom plavnom pozadinom i cyan/akcentnim bojama.
+- `themes/aurora.css` — tema sa svjetlosnom pozadinom, zelene i ljubičaste akcentima.
+- `themes/ember.css` — tema sa dubkim toplanom pozadinom i crveno-orančastim akcentima.
+
+Svaka se uključuje kao zasebna tema, npr.: `@import url('https://cdn.jsdelivr.net/gh/<user>/<repo>@latest/themes/ocean.css')`.
 
 ## Ključni CSS varijable koje tema override-uje
 

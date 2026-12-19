@@ -1,0 +1,36 @@
+/* Temu "Ember".
+ *
+ * Ovo je datoteka teme (flavor) u koraku themes/. Aktivira se kroz
+ * Custom CSS code u Jellyfinu, npr.:
+ * @import url('https://cdn.jsdelivr.net/gh/<user>/<repo>@latest/themes/ember.css')
+ *
+ * "Ember" je tema sa topljom, dubkom crveno-oranžnom pozadinom
+ * i ognjenim akcentima, opće različita od drugih tema (npr. teme
+ * "Aurora" i "Ocean").
+ */
+:root {
+    /* Legacy (10.x) CSS varijable */
+    --main-color: #ff7a3c;
+    --main-background: #1a0f0a;
+    --main-background-transparent: rgba(26, 15, 10, 0.85);
+    --hover-background: rgba(255, 122, 60, 0.14);
+    --hover-background-transparent: rgba(255, 122, 60, 0.08);
+    --second-background: #2a1611;
+    --main-text: #f5e9e2;
+    --white-text: #ffffff;
+    --dimmer-text: #c8a898;
+    --red-color: #ff5252;
+    --green-color: #66bb6a;
+    --blue-color: #64b5f6;
+    --cyan-color: #4dd0e1;
+    --yellow-color: #ffb74d;
+
+    /* Nova web (Jellyfin 12+) */
+    --jf-palette-background-default: #1a0f0a;
+    --jf-palette-background-secondary: #2a1611;
+    --jf-palette-primary-main: #ff7a3c;
+    --jf-palette-primary-focus: #ffab91;
+    --jf-palette-text-primary: #f5e9e2;
+    --jf-palette-text-secondary: #c8a898;
+    --jf-palette-surface-primary: #2a1611;
+}
