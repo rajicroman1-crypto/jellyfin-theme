@@ -31,7 +31,8 @@ Varijante teme (flavors) treba definirati u koraku `themes/` (npr. `themes/my-va
     ├── .gitkeep
     ├── ocean.css
     ├── aurora.css
-    └── ember.css
+    ├── ember.css
+    └── abyss-solaris.css
 ```
 
 - `theme.css` — glavni CSS datotek teme (početna datoteka teme).
@@ -42,6 +43,7 @@ Varijante teme (flavors) treba definirati u koraku `themes/` (npr. `themes/my-va
 - `themes/ocean.css` — tema sa dubkom plavnom pozadinom i cyan/akcentnim bojama.
 - `themes/aurora.css` — tema sa svjetlosnom pozadinom, zelene i ljubičaste akcentima.
 - `themes/ember.css` — tema sa dubkim toplanom pozadinom i crveno-orančastim akcentima.
+- `themes/abyss-solaris.css` — kombinacija Abyss i Solaris, s bojama iz prvog `ember.css`.
 
 Svaka se uključuje kao zasebna tema, npr.: `@import url('https://cdn.jsdelivr.net/gh/<user>/<repo>@latest/themes/ocean.css')`.
 
